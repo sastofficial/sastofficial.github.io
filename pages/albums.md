@@ -1,5 +1,5 @@
 # Album's/EP's i have listened to
-### Total Albums/EP's: 437
+### Total Albums/EP's: 447
 
 
 
@@ -437,6 +437,16 @@
 432. nottanishi - 21st century boy EP - October 30th 2026
 433. dingle999 - Young thug respect moments 1-8 - October 30th 2026
 434. dingle999 - not funny dude. - October 30th 2026
+435. Micah Dailey-White - MANIA - October 30th 2026
+436. imnotvrycreative - DOG PILE - October 30th 2026
+437. imnotvrycreative & raftheartist - TAKE IT OR LEAVE IT - October 31st 2026
+438. Olivia Rodrigo - you seem pretty sad for a girl so in love - October 31st 2026
+439. clwdy - wake - November 1st 2026
+440. vai5000 - self - November 1st 2026
+441. Dev Lemons - hunting what we already killed - November 1st 2026
+442. yaxzerothree - yaxzerothree - November 1st 2026
+443. fictions - it goes in circles - November 5th 2026
+444. Hesse Kassel - Morir Saltando - November 5th 2026
 
 I have also lisented to Breakcorist00 - Liminal Room but Discogs deleted it from their database so idk when i listened to it.
 I have also listened to Daft Punk - Discovery by watching Interstella 5555.
