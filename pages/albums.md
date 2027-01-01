@@ -447,6 +447,59 @@
 442. yaxzerothree - yaxzerothree - November 1st 2026
 443. fictions - it goes in circles - November 5th 2026
 444. Hesse Kassel - Morir Saltando - November 5th 2026
+445. vax - VAXINATION - November 6th 2026
+446. Porter Robinson - Smile! :D plus+ - November 6th 2026
+447. Olēka - Human Error - November 7th 2026
+448. Wendy Eisenberg - Wweennddyy Eeiisseennbbeerrgg - November 7th 2026
+449. Shygirl - SWALLOW! - November 8th 2026
+450. daine - In Endless Awe & Agony - November 8th 2026
+451. khel - hertz - November 8th 2026
+452. Ok Goodnight - stop/go - November 9th 2026
+453. drug bug - Hell for a Basement - November 9th 2026
+454. Ugly - The South Facade - November 10th 2026
+455. Légamo - Circulo de Fuego - November 10th 2026
+456. テレビ大陸音頭 - VS Tairiku Ondo - November 10th 2026
+457. 2hollis - Pirouette - November 11th 2026
+458. Jane Remover - Frailty (Deluxe) - November 12th 2026
+459. Maruja - Tír na nÓg - November 13th 2026
+460. Maruja - Connla's Well - November 13th 2026
+461. Niomi - Niomi - November 15th 2026
+462. AKRIILA - lucy miró al mundo y notó que está girando - November 15th 2026
+463. LCD Soundsystem - 45:33 (Reissue) - November 17th 2026
+464. LCD Soundsystem - This Is Happening - November 19th 2026
+465. Maruja - The Holy Inadequate (Live) - November 20th 2026
+466. ta1lsd0ll - cursed003 - November 20th 2026
+467. LCD Soundsystem - the long goodbye (lcd soundsystem live at madison square garden) - November 21st 2026
+468. Ninajirachi - I Love My Computer, All My Friends Are Inside It - November 27th 2026
+469. DJ Sona - DJ Sona (Mythic Mix) - November 27th 2026
+470. Ecco2K - Echo - November 28th 2026
+471. Ginseng - Disc 1 - November 28th 2026
+472. Slayyyter - wor$t man in america - December 4th 2026
+473. CASIOPEA - SUNSHINE & MOONLIGHT - December 4th 2026
+474. Portraits Of Tracy - Q: From Where Do Our Primal Instincts Originate? A: MTV! - December 5th 2026
+475. Swaggerboyz - Perdiendo Rasgos Adolescentes - December 5th 2026
+476. soowamisu - ♕ᏒᏋᏰᎧᏒᏁ ᎥᎥᎥᏁᏖᎧ ᏗᏁᎧᏖᏂᏋᏒ ᏇᎧᏒᏝᎴ♕ 〜 Ꮧ ᏁᏋᏇ ᏋᏒᏗ ᎥᎥᎥᏕ ᏂᏋᏒᏋ . . . - December 5th 2026
+477. ezcodylee - STUNT 4 LIFE - December 8th 2026
+478. Steve Lacy - Oh yeah? - December 10th 2026
+479. Vince Staples - Cry Baby - December 10th 2026
+480. Justice - Grand Theft Auto VI: Original Score - December 11th 2026
+481. Kelela - new avatar - December 16th 2026
+482. heavensouls - "discard" of the sower - December 19th 2026
+483. 300SkullsAndCounting & Jenny Sparks - THIS IS SPA TOWN! - December 19th 2026
+484. Genesis Owusu - REDSTAR WU & THE WORLDWIDE SCOURGE - December 26th 2026
+485. vai5000 & clwdy - GLOSS® - December 26th 2026
+486. Gorillaz - The Mountain - December 27th 2026
+487. Denzel Curry & Kenneth Blume - ii - December 27th 2026
+488. Jill Scott - To Whom This May Concern - December 28th 2026
+489. By Storm - My Ghosts Go Ghost - December 28th 2026
+490. tsubi club - trinket - December 29th 2026
+491. Angine de Poitrine - Vol.II - December 29th 2026
+492. Isaiah Rashad - It's Been Awful - December 30th 2026
+493. shteppi - are you lonely? - December 30th 2026
+494. Fontaines D.C. - Dopamine Chamber - December 30th 2026
+495. prettifun - FunHouse Deluxe - January 1st 2027
+496. Eazy - Eazy Tape - January 1st 2027
+
 
 I have also lisented to Breakcorist00 - Liminal Room but Discogs deleted it from their database so idk when i listened to it.
 I have also listened to Daft Punk - Discovery by watching Interstella 5555.
