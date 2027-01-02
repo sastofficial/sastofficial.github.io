@@ -1,5 +1,5 @@
 # Album's/EP's i have listened to
-### Total Albums/EP's: 499
+### Total Albums/EP's: 500
 
 
 
@@ -213,7 +213,7 @@
 208. Porter Robinson - Worlds - August 15th 2024
 209. Kendrick Lamar - Live @ Austin City Limits (Bootleg) - August 26th 2024
 210. JID - The Forever Story (Extended Version) - September 6th 2024
-211. SEXCORP., Astrophysics - SEXO, VIOLÊNCIA, RIO & SÃO PAULO - October 21st 2024
+211. SEXCORP. - SEXO, VIOLÊNCIA, RIO & SÃO PAULO - October 21st 2024
 212. Tyler, the Creator - Chromakopia - October 30th 2024
 213. Charli XCX - Brat and it’s completely different but also still brat - October 30th 2024
 214. Food House - Food House - November 4th 2024
@@ -499,6 +499,7 @@
 494. Fontaines D.C. - Dopamine Chamber - December 30th 2026
 495. prettifun - FunHouse Deluxe - January 1st 2027
 496. Eazy - Eazy Tape - January 1st 2027
+497. Manuel Göttsching - E2-E4 January 2nd 2027
 
 
 I have also lisented to Breakcorist00 - Liminal Room but Discogs deleted it from their database so idk when i listened to it.
